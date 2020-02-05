@@ -15,8 +15,8 @@
           open_time: 10:00:00,
           close_time: 23:00:00,
           price_range: "$31 to $50"
-          reviewIds: [12,24,31...],
-          reservationIds: [11,23,54,32...]
+          review_ids: [12,24,31...],
+          reservation_ids: [11,23,54,32...]
         }
         users: {
             1: {
@@ -25,9 +25,9 @@
                 first_name: "Doe",
                 last_name: "John",
                 primary_location: "New York"
-                reservationsIds: [1,2,3,4],
-                favoritesIds: [1,2,3,4, ...],
-                revewsIds: [1,2,3,4, ...]
+                reservations_ids: [1,2,3,4],
+                favorites_ids: [1,2,3,4, ...],
+                review_ids: [1,2,3,4, ...]
             }
         },
         reservation: {
