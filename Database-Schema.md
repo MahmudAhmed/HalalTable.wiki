@@ -8,6 +8,7 @@ Welcome to the open-tables wiki!
 |  email |  string | not null, index, unique  |
 |  first_name |  string |  not null |
 |  last_name | string  | not null  |
+|  favorite_id | integers  | not null, array:true, default: []  |
 | primary_location  | integer |  not null, between 0 and 10 |
 | password_digest  | string  |  not null |
 |  session_token |  string | not null, index, unique  |
@@ -17,6 +18,8 @@ Welcome to the open-tables wiki!
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+* favorite_id's array, points to primary key id in restaurants table
+
 
 ## Restaurants Table
 
@@ -26,7 +29,7 @@ Welcome to the open-tables wiki!
 | name  | string  |  not null |
 | phone_number  |  string |  not null, length == 10   |
 | street_address |  string |  not null, unique, index  |
-| ciyt  |  string |  not null |
+| city  |  string |  not null |
 | state  | string  |  not null |
 |  zip | string  |  not null |
 |  website | string  |  not null  |
@@ -72,15 +75,3 @@ Welcome to the open-tables wiki!
 * Index on restaurant_id, points to primary key id in restaurants table
 * Index on user_id, points to primary key id in users table
 
-
-## Favorites Table
-|  column_name | data_type  | details  |
-|---|---|---|
-| id  | integer  |  not null, primary key |
-| resturant_id | integer  | not null, indexed, foreign_key   |
-| user_id  | integer  |  not null, indexed, foreign_key  |
-|  created_at | datetime  | not null  |
-| updated_at  | datetime |  not null |
-
-* Index on resaurant_id, points to primary key id in restaurants table
-* Index on user_id, points to primary key id in users table
