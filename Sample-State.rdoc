@@ -46,10 +46,10 @@
                 id: 17,
                 user_id: 1, 
                 restaurant_id: 12, 
-                overall: 4.9,
+                overall: 5,
                 food: 4,
                 ambiance: 5,
-                service: 4,
+                service: 5,
                 body: "Great service!! I had such a wonderful birday here! Will definitely redo!"
              }
            }
