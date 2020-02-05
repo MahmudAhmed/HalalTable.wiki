@@ -51,7 +51,14 @@
                 ambiance: 5,
                 service: 4,
                 body: "Great service!! I had such a wonderful birday here! Will definitely redo!"
+             }
+           }
           }
-        }
-    }
-  } 
+    ui: {
+         loading: true/false
+    },
+    errors: {
+         login: ["Incorrect username/password combination"],
+  },
+   session: { currentUserId: 25 }
+} 
