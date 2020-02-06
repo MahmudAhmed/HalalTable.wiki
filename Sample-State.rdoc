@@ -16,6 +16,7 @@
           close_time: 23:00:00,
           price_range: "$31 to $50"
           capacity: 25
+          cusine: "American"
           review_ids: [12,24,31...],
           reservation_ids: [11,23,54,32...]
         }
