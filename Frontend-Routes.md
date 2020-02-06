@@ -13,5 +13,33 @@ Our components are organized as follows:
        * `TopCusinesItem`
 
 * `/restaurants` -> search page
+    * `SearchForm`
+    * `SearchFilterIndex`
+       * `SearchFilterItem`
     * `RestaurantsIndex`
        * `RestaurantsItem`
+
+* `/restaurants/:restaurant_id` -> show page
+    * `NavIndex`
+       * `NavItem`
+    * `RestaurantDetails`
+       * `RestaurantMap`
+    * `ReservationForm`
+    * `RestaurantReviewIndex`
+       * `RestaurantReviewIndexItem`
+       * `AddReviewForm`
+
+* `/users/:user_id` -> profile page
+    * `ProfileNavIndex`
+       * `ProfileNavItem`
+           * `ReservationIndex`
+           * `FavoriteRestaurants`
+           * `UpdateUserInfo` -> account details
+    * `UpcomingReservationIndex`
+       * `UpcomingReservationItem`
+    * `ReservationHistory`
+    * `ReservationHistoryIndex`
+       * `ReservationHistoryItem`
+
+
+
