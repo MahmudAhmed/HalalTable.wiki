@@ -17,7 +17,6 @@ Welcome to the open-tables wiki!
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
-* favorite_id's array, points to primary key id in restaurants table
 
 
 ## Restaurants Table
