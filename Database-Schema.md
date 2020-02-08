@@ -8,7 +8,6 @@ Welcome to the open-tables wiki!
 |  email |  string | not null, index, unique  |
 |  first_name |  string |  not null |
 |  last_name | string  | not null  |
-|  favorite_id | integers  | not null, array:true, default: []  |
 | primary_location  | integer |  not null, between 0 and 10 |
 | password_digest  | string  |  not null |
 |  session_token |  string | not null, index, unique  |
@@ -77,3 +76,15 @@ Welcome to the open-tables wiki!
 * Index on restaurant_id, points to primary key id in restaurants table
 * Index on user_id, points to primary key id in users table
 
+
+## Favorites Table
+
+|  column_name | data_type  | details  |
+|---|---|---|
+| id  | integer  |  not null, primary key |
+| restaurunts_id  | integer |  not null |
+| user_id  | integer  |  not null |
+|  created_at | datetime  | not null  |
+| updated_at  | datetime |  not null |
+
+* Joins table for users favorites restaurants, unique scope
