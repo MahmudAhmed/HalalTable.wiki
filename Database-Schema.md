@@ -36,7 +36,7 @@ Welcome to the open-tables wiki!
 | close_time  |  time |  not null  |
 | price_range  |  integer |  not null  |
 | capacity  |  integer |  not null  |
-| cusines  |  string |  not null  |
+| cuisines  |  string |  not null  |
 | owner_id  |  integer |  not null, foreign_key, index  |
 |  created_at | datetime  | not null  |
 | updated_at  | datetime |  not null |
