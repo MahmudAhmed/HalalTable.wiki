@@ -49,7 +49,7 @@ Welcome to the open-tables wiki!
 |  column_name | data_type  | details  |
 |---|---|---|
 | id  | integer  |  not null, primary key |
-| resturant_id | integer  | not null, indexed, foreign_key   |
+| restaurant_id | integer  | not null, indexed, foreign_key   |
 | user_id  | integer  |  not null, indexed, foreign_key  |
 |  party_size |  integer | not null  |
 |  date |  date | not null  |
@@ -62,7 +62,7 @@ Welcome to the open-tables wiki!
 |  column_name | data_type  | details  |
 |---|---|---|
 | id  | integer  |  not null, primary key |
-| resturant_id | integer  | not null, indexed, foreign_key   |
+| restaurant_id | integer  | not null, indexed, foreign_key   |
 | user_id  | integer  |  not null, indexed, foreign_key  |
 |  overall |  integer | not null,  between 0 and 5  |
 |  food |  integer | not null,  between 0 and 5  |
