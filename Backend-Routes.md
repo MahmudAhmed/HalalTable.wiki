@@ -22,19 +22,25 @@
 ### reservations
 ***
 
-* `GET /api/:user_id/reservations` - returns all reservations for a user
-* `GET /api/:user_id/reservations/:id` - returns a reservation
-* `POST /api/:user_id/reservations` - creates a reservation
-* `PATCH /api/:user_id/reservations/:id` - updates a reservation
-* `DELETE /api/:user_id/reservations/:id` - deletes a reservation
+* `GET /api/users/:user_id/reservations` - returns all reservations for a user
+* `GET /api/users/:user_id/reservations/:id` - returns a reservation
+* `POST /api/users/:user_id/reservations` - creates a reservation
+* `PATCH /api/users/:user_id/reservations/:id` - updates a reservation
+* `DELETE /api/users/:user_id/reservations/:id` - deletes a reservation
 
 ### reviews
 ***
 
-* `GET /api/:restaurant_id/reviews` - returns all reviews for a restaurant 
-* `POST /api/:restaurant_id/reviews` - creates a review
-* `PATCH /api/:restaurant_id/reviews/:id` - updates a review
-* `DELETE /api/:restaurant_id/reviews/:id` - deletes a review
+* `GET /api/restaurants/:restaurant_id/reviews` - returns all reviews for a restaurant 
+* `POST /api/restaurants/:restaurant_id/reviews` - creates a review
+* `PATCH /api/restaurants/:restaurant_id/reviews/:id` - updates a review
+* `DELETE /api/restaurants/:restaurant_id/reviews/:id` - deletes a review
 
+### favorites
+***
+
+* `GET /api/users/:user_id/favorites` - returns all favorites for a restaurant 
+* `POST /api/users/:user_id/favorites` - creates a favorite
+* `DELETE /api/users/:user_id/favorites/:id` - deletes a favorite
 
 
