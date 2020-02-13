@@ -3,7 +3,6 @@
     entities: { 
         restaurants: {
                    1 { 
-                   {
                        id: 1,
                        name: "Bait N' Hook",
                        owner_id: 11,
@@ -21,8 +20,8 @@
                        cusine: "American"
                        review_ids: [12,24,31...],
                        reservation_ids: [11,23,54,32...]
-              }
-        } 
+                   }
+        }, 
         users: {
             1: {
                 id: 1, 
@@ -45,13 +44,14 @@
                 time: 11: 15: 00,
                 
           }
-        }
+        },
         favorites: {
           1: {
                 id: 1,
                 user_id: 1, 
                 restaurant_id: 12, 
              }
+        },
         reviews: {
           17: {
                 id: 17,
@@ -63,13 +63,12 @@
                 service: 5,
                 body: "Great service!! I had such a wonderful birday here! Will definitely redo!"
              }
-           }
-          }
+          },
     ui: {
          loading: true/false
     },
     errors: {
          login: ["Incorrect username/password combination"],
-  },
-   session: { currentUserId: 25 }
-} 
+    },
+    session: { currentUserId: 25 }
+    } 
