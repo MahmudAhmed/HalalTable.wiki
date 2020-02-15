@@ -43,4 +43,11 @@
 * `POST /api/users/:user_id/favorites` - creates a favorite
 * `DELETE /api/users/:user_id/favorites/:id` - deletes a favorite
 
+### menu
+***
+
+* `GET /api/restaurants/:restaurant_id/menu` - returns all menu item for restaurant
+
+
+
 
