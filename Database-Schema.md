@@ -87,3 +87,20 @@ Welcome to the open-tables wiki!
 | updated_at  | datetime |  not null |
 
 * Joins table for users favorites restaurants, unique scope
+
+## Menu's Table
+
+|  column_name | data_type  | details  |
+|---|---|---|
+| id  | integer  |  not null, primary key |
+| restaurunts_id  | integer |  not null, unique |
+| item_1  | string  |  not null |
+| item_2  | string  |  not null |
+| item_3  | string  | 
+| item_4  | string  | 
+| item_5  | string  | 
+| item_6  | string  | 
+|  created_at | datetime  | not null  |
+| updated_at  | datetime |  not null |
+
+* Joins table for restaurants menu, each restaurant can have one menu. && at least 2 items in it.  
