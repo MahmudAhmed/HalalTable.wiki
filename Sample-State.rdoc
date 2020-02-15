@@ -45,6 +45,16 @@
                 
           }
         },
+        menu: {
+          1: {
+                id: 1, 
+                restaurant_id: 1,
+                item_1: Chicken Gyro
+                item_2: Lamb Gyro,
+                item_3: Cheese Burger,
+                
+          }
+        },
         favorites: {
           1: {
                 id: 1,
