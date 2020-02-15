@@ -49,9 +49,11 @@
           1: {
                 id: 1, 
                 restaurant_id: 1,
-                item_1: Chicken Gyro
-                item_2: Lamb Gyro,
-                item_3: Cheese Burger,
+                menu_items = {
+                   item_1: dish name ---> description ---> price,
+                   item_2: dish name ---> description ---> price,
+                   item_3: dish name ---> description ---> price
+                }
                 
           }
         },
