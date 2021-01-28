@@ -1,1 +1,1 @@
-Welcome to the open-tables wiki!
+Welcome to the halal-tables wiki!
